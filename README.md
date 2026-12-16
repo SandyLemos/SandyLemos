@@ -1,143 +1,67 @@
-# 🐧 Alessandra Lemos
+# 👩🏻‍💻 Alessandra Lemos
 
-**`🚀 Engenheira de Software & Técnica em Redes`**
+### Software Engineering Student | Full Stack Development | Technology e Innovation
 
-Construindo o futuro através do aprendizado contínuo e da execução prática. Minha trajetória é definida pela evolução constante: unindo a base analítica da Engenharia de Software (UNEB) ao conhecimento técnico de Redes (IFBA), desenvolvi uma visão sistêmica e ampliada da tecnologia.
-Atualmente, participo do Programa Bolsa Futuro Digital – CEPEDI, onde desenvolvo habilidades em programação fullstack, banco de dados e metodologias ágeis, além de trabalhar em projetos voltados à inovação e transformação digital.
-Minha base sólida em Arduino e robótica me proporcionou um raciocínio lógico aguçado para automação, o que hoje aplico no desenvolvimento de software. Sou movida pela curiosidade técnica e busco constantemente evoluir explorando novas fronteiras, como a Inteligência Artificial e tecnologias emergentes.
+Sou estudante de **Engenharia de Software na Universidade do Estado da Bahia (UNEB)** e Técnica em Redes de Computadores pelo IF Baiano. Minha trajetória na tecnologia combina desenvolvimento de software, infraestrutura e interesse por soluções que conectam diferentes áreas do conhecimento.
 
-  <a href = "mailto:allalessandra582@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/alessandra-lemos-6518b3320/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
----
-### 🤖 Linguagens e Tecnologias
+Minha formação técnica em Redes me proporcionou uma visão sistêmica sobre o funcionamento da tecnologia, enquanto a Engenharia de Software ampliou meu interesse por arquitetura, desenvolvimento e construção de soluções digitais.
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Java" 
-    title="Java"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Ruby"
-    title="Ruby" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Tailwind" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
-        
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
+Concluí minha capacitação em desenvolvimento Full Stack pelo **Programa Bolsa Futuro Digital – CEPEDI**, com foco em **Ruby on Rails**, aprofundando conhecimentos em desenvolvimento web, arquitetura MVC, integração com banco de dados e construção de aplicações.
 
-<br/>
-<br/>
+Atualmente, integro a **LIAO – Liga Acadêmica de Inteligência Artificial e Otimização (UFBA)**, onde tenho contato com estudos e atividades práticas envolvendo Inteligência Artificial, Otimização e técnicas computacionais.
 
-<details open>  
-  <summary><h2>🎬 Projetos em Destaque</h2></summary>
-
-  <p align="left">
-    <table border="0">
-      <tr>
-        <td width="50%" valign="top">
-          <ins><strong>📽️ Movie Tech</strong></ins> (JS • HTML • CSS)<br />
-          <br />
-          <a href="https://github.com/SandyLemos/Trabalho-Cinema">
-          </a>
-          <p align="left">
-            <br />
-            <strong>O Problema:</strong> Modernização de um sistema de cinema local com interface datada e pouco intuitiva.<br />
-            <strong>Meu Papel:</strong> Concepção do <strong>Protótipo (UI/UX)</strong> e implementação da <strong>Interface Front-end</strong>.
-          </p>
-          <p align="center">
-            <a href="https://github.com/SandyLemos/Trabalho-Cinema">
-              <img src="https://img.shields.io/badge/Repositório-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repo">
-            </a>
-          </p>
-        </td>
-        <td width="50%" valign="top">
-          <ins><strong> EVEM - Event Managment + dashboard</strong></ins> (TypeScript + CSS)<br />
-          <br />
-          <p align="left">
-            <br />
-            <strong>O Desafio:</strong> Criar uma plataforma bilateral que integra a jornada do participante (compra e ingressos) à visão do administrador (gestão e métricas), garantindo uma experiência fluida para ambos os perfis.<br />
-            <strong>Meu Papel:</strong> Concepção do <strong>Protótipo (UI/UX)</strong> e desenvolvimento <strong>Front-end</strong>, com foco especial na criação do <strong>Dashboard administrativo</strong> e na interface de gerenciamento de eventos.
-          </p>
-          <p align="center">
-            <a href="https://github.com/SandyLemos/dashboard">
-              <img src="https://img.shields.io/badge/Repositório-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repo">
-            </a>
-          </p>
-        </td>
-      </tr>
-    </table>
-  </p>
+Acredito no aprendizado construído na prática: transformar conceitos em aplicações, investigar problemas e desenvolver soluções que façam sentido no mundo real. Tenho especial interesse nas áreas de **Desenvolvimento de Software, Inteligência Artificial, Dados e Infraestrutura**.
 
 ---
-  <a href="https://github.com/SandyLemos?tab=repositories">
-    <img alt="All Repositories" src="https://custom-icon-badges.demolab.com/badge/-Confira%20Todos%20os%20Meus%20Projetos-1F222E?style=for-the-badge&logoColor=white&logo=repo"/>
-  </a>
-</details>
+
+### 🧰 Tecnologias e Ferramentas
+
+**💻 Desenvolvimento Web**
+<br/>
+
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
+![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=flat-square&logo=rubyonrails&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**🗄️ Dados e Banco de Dados**
+<br/>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+**⚙️ Ferramentas e Infraestrutura**
+<br/>
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+
+---
+
+### 🌱 Interesses e Aprendizado Contínuo
+
+- Desenvolvimento Full Stack e arquitetura de software.
+- Inteligência Artificial e agentes inteligentes.
+- Ciência de Dados e análise de informações.
+- Otimização e resolução de problemas computacionais.
+- Infraestrutura, redes e cibersegurança.
+
+---
+
+### 📫 Vamos nos conectar?
+
+Se você também gosta de tecnologia, inovação e desenvolvimento de soluções, vamos trocar ideias!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alessandra-lemosz/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:allalessandra582@gmail.com)
+
+---
